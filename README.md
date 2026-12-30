@@ -7,7 +7,7 @@
 ### Hi, I'm Nilutpol 👋 I like to break and make things.
 
 **Robotics engineer** building robots that can perceive, plan, and find their way.<br>
-From simulated farms to hands-on hardware, I'm happiest when ideas start moving. 🤖
+From simulated robots to hands-on hardware, I'm happiest when ideas start moving. 🤖
 
 [![Portfolio](https://img.shields.io/badge/Explore_the_portfolio-28734B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nilutpolkashyap.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nilutpolkashyap/)
@@ -21,7 +21,7 @@ From simulated farms to hands-on hardware, I'm happiest when ideas start moving.
 
 I built my first robot in **2015** and have been tinkering ever since. My work spans **autonomous navigation, SLAM, path planning, motion planning, and computer vision**—with plenty of ROS 2 and simulation along the way.
 
-🌱 At Acceleration Robotics, I deployed autonomous navigation for agricultural robots using **ROS 2 and NVIDIA Isaac Sim**.<br>
+🌱 At Acceleration Robotics, I worked on autonomous navigation for agricultural robots, deploying to physical hardware and using **ROS 2 and NVIDIA Isaac Sim** for development and simulation.<br>
 🔍 As an Intel Edge Software Innovator, I explored edge AI and helped moderate [Awesome OpenVINO](https://github.com/openvinotoolkit/awesome-openvino).<br>
 🎤 I was part of the organizing team for **ROSCon India 2023, 2024, and 2025**, and love sharing what I learn with the robotics community.
 
