@@ -30,10 +30,10 @@ I built my first robot in **2015** and have been tinkering ever since. My work s
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/nilutpolkashyap/fusion2urdf"><img src="assets/fusion2urdf.webp" alt="Fusion 360 robot model for the fusion2urdf plugin" width="100%"></a>
-<h3><a href="https://github.com/nilutpolkashyap/fusion2urdf">🦾 fusion2urdf</a></h3>
-Export a robot designed in Fusion 360 as a URDF for ROS, ROS 2, and Gazebo.
-<br><br><code>Fusion 360</code> <code>URDF</code> <code>ROS 2</code>
+<a href="https://github.com/nilutpolkashyap/vision_guided_tube_sorting"><img src="https://raw.githubusercontent.com/nilutpolkashyap/vision_guided_tube_sorting/main/assets/Supervised_Rack-to-Rack_Sample-Tube_Sorting.webp" alt="Vision-guided rack-to-rack sample tube sorting" width="100%"></a>
+<h3><a href="https://github.com/nilutpolkashyap/vision_guided_tube_sorting">🧪 Vision-guided tube sorting</a></h3>
+Explore robotic test tube sorting with a manipulator and a depth camera.
+<br><br><code>ROS 2</code> <code>Gazebo</code> <code>Computer vision</code> <code>Moveit 2</code> <code>Kinova Gen 3 Lite</code> 
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/nilutpolkashyap/esp32_gesture_controlled_robot"><img src="assets/gesture-robot.webp" alt="Gesture controlled robot hardware" width="100%"></a>
